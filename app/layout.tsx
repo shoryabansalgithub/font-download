@@ -28,26 +28,34 @@ const jetbrainsMono = localFont({
   display: "swap",
 });
 
+const title = "Fontstealer - Extract the fonts from any website";
+const description =
+  "Paste a URL and get every font the site uses: preview each weight and style, download the files, and find close free alternatives.";
+
 export const metadata: Metadata = {
-  title: "Analyze Any Font - Extract Fonts from Any Website",
-  description: "Discover and analyze fonts from any website. Just enter a URL and get instant access to all the fonts used.",
+  metadataBase: new URL("https://font-stealer.vercel.app"),
+  title,
+  description,
   openGraph: {
-    title: "Analyze Any Font",
-    description: "Extract and analyze fonts from any website instantly.",
+    type: "website",
+    url: "/",
+    siteName: "Fontstealer",
+    title,
+    description,
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Analyze Any Font OG Image",
+        alt: "A retro CRT monitor with FONTSTEALER engraved on the screen above a URL bar",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Analyze Any Font",
-    description: "Extract and analyze fonts from any website instantly.",
-    images: ["/og-image.png"],
+    title,
+    description,
+    images: ["/og-image.jpg"],
   },
   icons: {
     icon: "/logo.png",

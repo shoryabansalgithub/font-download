@@ -105,6 +105,9 @@ select {
  */
 .crt-letter {
   position: relative;
+  /* Without its own layer, Chrome drops the clipped-gradient fill on a letter
+     whose transform is near identity (the second T paints as a pale ghost). */
+  will-change: transform;
 }
 
 /* The fill lives on a nested span because a background-clip:text fill paints
